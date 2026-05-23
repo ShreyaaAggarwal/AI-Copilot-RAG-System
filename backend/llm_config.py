@@ -1,6 +1,6 @@
 import os
 from dotenv import load_dotenv
-from langchain_ollama import OllamaLLM
+from langchain_ollama import ChatOllama
 from langchain_openai import ChatOpenAI
 
 load_dotenv()
@@ -14,4 +14,4 @@ def get_llm(use_cloud=False):
             openai_api_base="https://openrouter.ai/api/v1",
         )
     # Default: Local Ollama
-    return OllamaLLM(model="gemma2:2b")
+    return ChatOllama(model="gemma2:2b")

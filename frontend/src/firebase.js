@@ -3,12 +3,12 @@ import { getAuth, GoogleAuthProvider, signInWithPopup } from "firebase/auth";
 
 // PASTE YOUR CONFIG FROM FIREBASE CONSOLE HERE
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.appspot.com",
-  messagingSenderId: "YOUR_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyD5fTyQOIrwlSP5KgVr1AcGUx80Z9C3o1g",
+  authDomain: "my-byoc-copilot-5478a.firebaseapp.com",
+  projectId: "my-byoc-copilot-5478a",
+  storageBucket: "my-byoc-copilot-5478a.firebasestorage.app",
+  messagingSenderId: "632610288848",
+  appId: "1:632610288848:web:6d745e177d00e74466dad5"
 };
 
 const app = initializeApp(firebaseConfig);
